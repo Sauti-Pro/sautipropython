@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sautipro"
+version = "1.0.0"
+description = "Python client for the Sauti Pro API: SMS, WhatsApp, one-time codes, scheduling and account balance."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+keywords = ["sms", "whatsapp", "otp", "kenya", "sautipro"]
+dependencies = []
+
+[project.urls]
+Documentation = "https://www.sautipro.co.ke/developers"
